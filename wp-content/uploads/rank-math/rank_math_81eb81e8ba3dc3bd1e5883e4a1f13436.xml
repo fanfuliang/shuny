@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//www.transphere.com/video-sitemap.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-video/1.1 http://www.google.com/schemas/sitemap-video/1.1/sitemap-video.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+	<url>
+		<loc>https://www.transphere.com/whats-the-difference-between-tiktok-and-douyin/</loc>
+		<video:video>
+			<video:title><![CDATA[Video Placeholder]]></video:title>
+			<video:publication_date>2019-01-23T01:41:21-08:00</video:publication_date>
+			<video:description><![CDATA[]]></video:description>
+			<video:player_loc>https://www.youtube.com/embed/XHOmBV4js_E</video:player_loc>
+			<video:thumbnail_loc>https://advich-wordpress-static-resources.s3.us-west-2.amazonaws.com/sunyu/2023/12/18141945/mini.jpg</video:thumbnail_loc>
+			<video:duration>16</video:duration>
+			<video:family_friendly>yes</video:family_friendly>
+			<video:uploader info="https://www.transphere.com/author/transphere/">transphere transphere</video:uploader>
+		</video:video>
+		<video:video>
+			<video:title><![CDATA[]]></video:title>
+			<video:publication_date>2023-12-15T08:49:17-06:00</video:publication_date>
+			<video:description><![CDATA[]]></video:description>
+			<video:thumbnail_loc>https://advich-wordpress-static-resources.s3.us-west-2.amazonaws.com/sunyu/2023/12/18141945/mini.jpg</video:thumbnail_loc>
+			<video:content_loc>https://advich-wordpress-static-resources.s3.us-west-2.amazonaws.com/sunyu/2023/12/08141350/Short-of-the-amazing-Douyin-features-available.mp4</video:content_loc>
+			<video:family_friendly>yes</video:family_friendly>
+			<video:uploader info="https://www.transphere.com/author/transphere/">transphere transphere</video:uploader>
+		</video:video>
+	</url>
+	<url>
+		<loc>https://www.transphere.com/trends-in-china-2023/</loc>
+		<video:video>
+			<video:title><![CDATA[China’s latest music sensation : Virtual idol Luo Tianyi]]></video:title>
+			<video:publication_date>2019-03-01T00:00:00+00:00</video:publication_date>
+			<video:description><![CDATA[Subscribe to our YouTube channel for free here: https://sc.mp/subscribe-youtubeFrom an outsider’s point of view, Luo Tianyi is just a hologram. But in the ey...]]></video:description>
+			<video:player_loc>https://www.youtube.com/embed/5I2yy6KqnwM</video:player_loc>
+			<video:thumbnail_loc>https://www.transphere.com/wp-content/uploads/2023/02/Shanghai-Chinese-market-trends-2023.jpg</video:thumbnail_loc>
+			<video:duration>208</video:duration>
+			<video:family_friendly>yes</video:family_friendly>
+			<video:uploader info="https://www.transphere.com/author/transphere/">transphere transphere</video:uploader>
+		</video:video>
+	</url>
+	<url>
+		<loc>https://www.transphere.com/blockchain-localization-why-does-it-matter/</loc>
+		<video:video>
+			<video:title><![CDATA[]]></video:title>
+			<video:publication_date>2022-11-24T10:25:55-06:00</video:publication_date>
+			<video:description><![CDATA[]]></video:description>
+			<video:thumbnail_loc>https://www.transphere.com/wp-content/uploads/2022/11/blockchain-副本-中.jpg</video:thumbnail_loc>
+			<video:content_loc>https://advich-wordpress-static-resources.s3.us-west-2.amazonaws.com/sunyu/2022/11/07144846/40s-Snippet.mp4</video:content_loc>
+			<video:family_friendly>yes</video:family_friendly>
+			<video:uploader info="https://www.transphere.com/author/advich/">advich</video:uploader>
+		</video:video>
+	</url>
+	<url>
+		<loc>https://www.transphere.com/video-game-localization-roi/</loc>
+		<video:video>
+			<video:title><![CDATA[The ONE strategy to DOUBLE your player base]]></video:title>
+			<video:publication_date>2023-05-15T00:00:00+00:00</video:publication_date>
+			<video:description><![CDATA[Unlike other tactics, localization can be the quickest way to achieve rapid growth. It has been used repeatedly by companies worldwide to reach global status...]]></video:description>
+			<video:player_loc>https://www.youtube.com/embed/-vZHmbqzk8M</video:player_loc>
+			<video:thumbnail_loc>https://www.transphere.com/wp-content/uploads/2023/04/Video-Game-Localization-Mini-Featured.jpg</video:thumbnail_loc>
+			<video:duration>421</video:duration>
+			<video:family_friendly>yes</video:family_friendly>
+			<video:uploader info="https://www.transphere.com/author/transphere/">transphere transphere</video:uploader>
+		</video:video>
+	</url>
+</urlset>

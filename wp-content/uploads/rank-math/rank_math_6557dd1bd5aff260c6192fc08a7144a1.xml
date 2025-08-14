@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//www.transphere.com/main-sitemap.xsl"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+	<Document>
+		<name>Locations for https://www.transphere.com/</name>
+		<open>1</open>
+		<Folder>
+			<atom:link href="https://www.transphere.com" />
+			<Placemark>
+				<name><![CDATA[https://www.transphere.com/]]></name>
+				<description><![CDATA[Multilingual Translation & Service Provider - Sunyu Transphere - Multilingual Translation & Service Provider - Sunyu Transphere]]></description>
+				<address><![CDATA[Sunyu Tower, 19 East Bailongjiang Road, Jianye District, Nanjing, Jiangsu, 210019, China]]></address>
+				<phoneNumber><![CDATA[]]></phoneNumber>
+				<atom:link href="https://www.transphere.com"/>
+				<LookAt>
+					<altitude>0</altitude>
+					<range></range>
+					<tilt>0</tilt>
+				</LookAt>
+				<Point>
+				</Point>
+			</Placemark>
+		</Folder>
+	</Document>
+</kml>

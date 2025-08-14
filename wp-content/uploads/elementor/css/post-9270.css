@@ -1,0 +1,26 @@
+.elementor-widget .tippy-tooltip .tippy-content{text-align:center;}/* Start custom CSS for image, class: .elementor-element-e1e54c3 */.elementor-9270 .elementor-element.elementor-element-e1e54c3 img {
+  transition: transform 0.5s ease;
+}
+
+.elementor-9270 .elementor-element.elementor-element-e1e54c3 img:hover {
+  transform-origin: 0% 50%;
+  transform: scale(1.1);
+}
+
+.elementor-9270 .elementor-element.elementor-element-e1e54c3 img:hover + .elementor-element-overlay {
+  z-index: 1;
+}
+
+.elementor-9270 .elementor-element.elementor-element-e1e54c3 img:hover + .elementor-element-overlay .elementor-editor-element-setting {
+  display: block;
+}
+
+.elementor-9270 .elementor-element.elementor-element-e1e54c3 .elementor-element-overlay,
+.elementor-9270 .elementor-element.elementor-element-e1e54c3 .elementor-editor-element-settings {
+  display: none;
+}
+
+.elementor-9270 .elementor-element.elementor-element-e1e54c3 img:hover + .elementor-element-overlay .elementor-editor-element-setting:hover {
+  transform-origin: 100% 50%;
+  transform: scale(1.2);
+}/* End custom CSS */
